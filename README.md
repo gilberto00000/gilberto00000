@@ -77,3 +77,11 @@ Projetos focados em autenticação, CRUDs, versionamento de APIs e persistência
 <p align="center">
   <i>“Código limpo, arquitetura consistente e evolução contínua.”</i>
 </p>
+
+---
+
+## Contribuições
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gilberto00000&theme=tokyonight&hide_border=true"/>
+</p>
