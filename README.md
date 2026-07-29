@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SEU_USUARIO">
+  <a href="https://github.com/gilberto00000">
     <img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge&color=8B5CF6&labelColor=0F172A">
   </a>
-  <a href="https://linkedin.com/in/SEU_USUARIO">
+  <a href="https://linkedin.com/in/gilberto-mendes-37b6aa326">
     <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </p>
