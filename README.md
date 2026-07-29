@@ -68,14 +68,9 @@ Projetos focados em autenticação, CRUDs, versionamento de APIs e persistência
 
 ## GitHub Analytics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gilberto00000&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=8B5CF6"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gilberto00000&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6"/>
-</p>
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=gilberto00000&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=8B5CF6"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gilberto00000&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6"/> </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gilberto00000&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6"/>
-</p>
+<p align="center"> <img src="https://streak-stats.demolab.com?user=gilberto00000&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6"/> </p>
 
 ---
 
