@@ -70,7 +70,7 @@ Projetos focados em autenticação, CRUDs, versionamento de APIs e persistência
 ## Contato
 
 * GitHub: https://github.com/gilberto00000
-* LinkedIn: https://linkedin.com/in/gilberto-mendes-37b6aa326
+* LinkedIn: https://linkedin.com/in/gilberto00000
 
 ---
 
